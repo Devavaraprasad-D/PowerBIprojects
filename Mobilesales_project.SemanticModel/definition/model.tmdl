@@ -1,0 +1,18 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Mobile_Sales"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Mobile_Sales
+ref table DateTableTemplate_7b872525-3dac-4947-b869-802061c3e6af
+ref table LocalDateTable_d38ae52e-542b-44e8-9873-63df2f997cb9
+

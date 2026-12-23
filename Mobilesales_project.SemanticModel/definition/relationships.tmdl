@@ -1,0 +1,5 @@
+relationship 8211a164-4e49-4bb8-9f4a-b89f5dd44e7c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Mobile_Sales.Launch_Date
+	toColumn: LocalDateTable_d38ae52e-542b-44e8-9873-63df2f997cb9.Date
+
